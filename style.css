@@ -1,0 +1,273 @@
+/* 渐与悟 - 样式表 */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", serif;
+    background-color: #faf8f5;
+    color: #2c2c2c;
+    line-height: 2;
+    letter-spacing: 0.05em;
+}
+
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+}
+
+/* 头部 */
+header {
+    text-align: center;
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid #d4c5a9;
+}
+
+header h1 {
+    font-size: 2.2em;
+    font-weight: 700;
+    color: #3a3028;
+    letter-spacing: 0.15em;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    font-size: 1em;
+    color: #8a7e6e;
+    font-style: italic;
+    letter-spacing: 0.1em;
+}
+
+/* 导航 */
+.nav-links {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 0.9em;
+}
+
+.nav-links a {
+    color: #8a7e6e;
+    text-decoration: none;
+    margin: 0 12px;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #3a3028;
+    text-decoration: underline;
+}
+
+/* 首页 */
+.home .intro {
+    text-align: center;
+    font-size: 1.15em;
+    margin: 48px 0;
+    color: #4a4038;
+}
+
+.home .intro p {
+    margin-bottom: 16px;
+}
+
+.start-reading {
+    text-align: center;
+    margin: 48px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 36px;
+    background-color: #3a3028;
+    color: #faf8f5;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 1em;
+    margin: 0 8px;
+    transition: background-color 0.2s;
+    letter-spacing: 0.1em;
+}
+
+.btn:hover {
+    background-color: #5a4e3e;
+}
+
+.btn-secondary {
+    background-color: #d4c5a9;
+    color: #3a3028;
+}
+
+.btn-secondary:hover {
+    background-color: #c4b599;
+}
+
+.chapters-preview {
+    margin-top: 48px;
+    padding-top: 32px;
+    border-top: 1px solid #d4c5a9;
+}
+
+.chapters-preview h3 {
+    text-align: center;
+    font-size: 1.1em;
+    color: #8a7e6e;
+    margin-bottom: 20px;
+    letter-spacing: 0.1em;
+}
+
+.chapters-preview ol {
+    list-style: none;
+    padding: 0;
+}
+
+.chapters-preview li {
+    text-align: center;
+    padding: 8px 0;
+    font-size: 1.05em;
+}
+
+.chapters-preview a {
+    color: #3a3028;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.chapters-preview a:hover {
+    color: #8a7e6e;
+    text-decoration: underline;
+}
+
+/* 目录页 */
+.contents-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contents-list li {
+    padding: 14px 0;
+    border-bottom: 1px solid #e8e0d0;
+    font-size: 1.1em;
+}
+
+.contents-list a {
+    color: #3a3028;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.contents-list a:hover {
+    color: #8a7e6e;
+    text-decoration: underline;
+}
+
+/* 章节页 */
+.chapter header h2 {
+    font-size: 1.6em;
+    text-align: center;
+    margin: 32px 0;
+    color: #3a3028;
+    letter-spacing: 0.1em;
+}
+
+.content {
+    font-size: 1.05em;
+    color: #3a3028;
+}
+
+.content p {
+    margin-bottom: 20px;
+    text-indent: 2em;
+}
+
+.content strong {
+    color: #5a3e2b;
+    font-weight: 700;
+}
+
+.content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 0.95em;
+}
+
+.content table th,
+.content table td {
+    border: 1px solid #d4c5a9;
+    padding: 8px 12px;
+    text-align: center;
+}
+
+.content table th {
+    background-color: #f0ebe3;
+}
+
+.content hr {
+    border: none;
+    border-top: 1px solid #d4c5a9;
+    margin: 32px 0;
+}
+
+/* 前后导航 */
+.prev-next {
+    display: flex;
+    justify-content: space-between;
+    margin: 48px 0 32px;
+    padding-top: 24px;
+    border-top: 1px solid #d4c5a9;
+}
+
+.nav-arrow {
+    color: #8a7e6e;
+    text-decoration: none;
+    font-size: 0.95em;
+    transition: color 0.2s;
+    max-width: 45%;
+}
+
+.nav-arrow:hover {
+    color: #3a3028;
+}
+
+/* 页脚 */
+footer {
+    text-align: center;
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid #d4c5a9;
+    color: #8a7e6e;
+    font-size: 0.85em;
+    letter-spacing: 0.05em;
+}
+
+/* 响应式 */
+@media (max-width: 600px) {
+    .container {
+        padding: 24px 16px 40px;
+    }
+
+    header h1 {
+        font-size: 1.6em;
+    }
+
+    .chapter header h2 {
+        font-size: 1.3em;
+    }
+
+    .content p {
+        text-indent: 1.5em;
+    }
+
+    .prev-next {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-arrow {
+        max-width: 100%;
+    }
+}
